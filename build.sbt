@@ -2,7 +2,7 @@ name := "htmltags"
 
 organization := "com.greenfossil"
 
-version := "1.4.1-RC2"
+version := "1.4.1"
 
 scalaVersion := "3.8.3"
 
